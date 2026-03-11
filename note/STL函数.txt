@@ -1,0 +1,89 @@
+accumulate(beg,end,init)		加和，init求和初始值
+atoi(const char*)
+stoi(const string*)			string转数字
+fill(beg,end,num)			填充数组	
+is_sorted(beg,end)			判断是否有序
+iota(beg,end)				递增1后填充
+lower_bound(beg,end,num)	>=			关于自定义比较函数： 返回第一个 false 的元素     num是自定义函数中的 第二个参数
+upper_bound(beg,end,num) 	>			关于自定义比较函数： 返回第一个 true 的元素     num是自定义函数中的 第一个参数
+max_element(beg,end)		max地址
+min_element(beg,end)
+minmax(a,b)				pair
+minmax_element(beg,end)	pair两个地址
+nth_element(beg,nth,end)	第n小，且前均<=，后均>=
+next_permutation(beg,end)	求下一个字典序大一号的排列，最大则返回false
+partial_sort(beg,mid,end)	对beg到mid之间的数进行排序
+partial_sum(beg,end,back_inserter(b))	求序列前缀和，依次插入到b序列后面
+reverse(beg,end)			数列翻转
+set_union(beg,end,beg,end,inserter(c,beg))	求两个集合的并集并插入到c后面
+set_intersection(beg,end,beg,end,inserter(c,beg))	求两个集合的交集并插入到c后面
+set_difference(beg,end,beg,end,inserter(c,beg))	求两个集合的差集并插入到c后面
+to_string()				数字转字符串
+unique(beg,end)			去重，返回去重后的第一个重复地址		PS1：一般需要原数列有序	PS2：一般用于离散化
+__builtin_ffs(x)				二进制中最后一位1的位数
+__builtin_popcount(x)		二进制中1的个数
+__builtin_ctz(x)				二进制中末尾0的个数
+__builtin_clz(x)				二进制中前导0的个数
+__builtin_parity(x)			二进制中1个数的奇偶性，奇1偶0
+PS：上述builtin函数若对long long使用需要函数名后加ll，且注意位运算结果默认int，longlong的结果需要强制转
+distance(beg,it)			迭代器转下标
+
+PS：位运算：&按位与，I按位或，^按位异或，~取反，<<左移，>>右移
+
+
+string特别篇：
+比较运算符：字典顺序	PS：aaaa<aaaaa
+123+456=123456
+getline(cin,s)读取一行，遇到回车符终止不读，需提前读取回车，如getchar()、cin.get()
+s.c_str()	string转化为char[]
+s.push_back()			结尾插入
+s.inser(pos,element)	pos位置插入
+s.append(str)			结尾添加字符串
+s.clear()				清空
+s.erase				删除
+	(pos,len)			pos开始len个字符
+	(it p)				p所指的字符
+	(it1,it2)			迭代器区间[it1,it2)上的字符
+s.replace				替换
+	(pos,n,str)		pos开始n个字符换成str
+	(pos,n,n1,c)		pos开始n个字符换成n1个字符C
+	(it1,it2,str)		迭代器区间[it1,it2)换成str
+tolower(s[i])			转换小写
+toupper(s[i])			转换大写
+PS：全体转换transform(s.begin(),s.end(),s.begin(),::tolower/::toupper)
+stoi(s)				转换int
+stoll(s)				转换long long
+stod(s)				转换double
+stold(s)				转换long double
+s.substr(pos,n)			截取pos开始n个字符
+s.find(str,pos)			pos开始找str子串，返回位置索引，-1表示找不到
+s.find(c,pos)			pos开始找字符c
+s.rfind()				从pos开始反向查找
+s.find_first_of(str,pos)	从pos开始找第一个属于str的字符
+s.find_first_not_of(str,pos)	从pos开始找第一个不属于str的子串
+s.find_last_of(str,pos)	从pos开始找最后一个属于str的字符
+s.find_last_not_of(str,pos)	从pos开始找最后一个不属于str的子串
+
+
+cin,cout解锁：
+ios::sync_with_stdio(false);
+cin.tie(0),cout.tie(0);
+
+小数位置
+cout<<setprecision(3)<<sum<<endl;（取消后置0）
+保留后置0在输出前加上：
+cout.setf(ios::fixed);
+取消后置0：
+cout.unsetf(ios::fixed);
+宽度设置（默认结果靠右）：
+cout<<setw(5)<<sum;
+宽度空位填充：
+cout<<setw(5)<<setfill('0')<<sum;  
+PS：感觉不如printf的%nmd，n为前置填充符，m为宽度，若m为负数则结果靠左。
+
+取整：
+floor	向下取整
+ceil		向上取整
+round	四舍五入
+
+

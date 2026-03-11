@@ -1,0 +1,20 @@
+			预处理	询问		空间		码量		支持操作
+线段树		logn		logn		mlogn	大		all
+树状数组		n		logn		n		小		all
+ST表			nlogn	1		nlogn	小		可重复贡献+不支持修改
+
+线段树适用题型：
+1.区间查询与修改
+2.左右区间前缀维护
+以最大子段和为例：
+struct score{
+	int v,ml,mr,mx;//序列总和，含左端点的最大子段和，含右端点的最大子段和，最大子段和
+};
+void up(int t)//向上传递最大字段和
+{
+	a[t].v=a[el].v+a[er].v;
+	a[t].ml=max(a[el].ml,a[el].v+a[er].ml);
+	a[t].mr=max(a[er].mr,a[er].v+a[el].mr);
+	a[t].mx=max(max(a[el].mx,a[er].mx),a[el].mr+a[er].ml);
+}
+3.主席树（可持久化权值线段树）

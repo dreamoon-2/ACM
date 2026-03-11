@@ -1,0 +1,1 @@
+{"name":"Local: P_4178_Tree(dsu_on_tree)","url":"d:\\dreamoon\\ACM\\luogu\\P_4178_Tree(dsu_on_tree).cpp","tests":[{"id":1769608552597,"input":"7\n1 6 13 \n6 3 9 \n3 5 7 \n4 1 3 \n2 4 20 \n4 7 2 \n10","output":"5"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\dreamoon\\ACM\\luogu\\P_4178_Tree(dsu_on_tree).cpp","group":"local","local":true}

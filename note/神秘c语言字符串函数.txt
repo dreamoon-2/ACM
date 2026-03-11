@@ -1,0 +1,2 @@
+s.c_str()		string转c语言的char数组
+strtoX(char[],char **endp,int base) 将一个char数组转成X类型的base进制数

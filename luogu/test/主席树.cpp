@@ -1,0 +1,65 @@
+#include<bits/stdc++.h>
+#define ll long long
+#define rep(i,x,n) for(int i=x;i<=n;i++)
+#define dep(i,x,n) for(int i=n;i>=x;i--)
+#define _rep(i,x,n) for(int i=x;i<n;i++)
+#define _dep(i,x,n) for(int i=n-1;i>=x;i--)
+#define dbg(x) cout<<#x<<' '<<x<<endl
+
+#define add(t) t?t:(tr.push_back((PST){}),t=tr.size()-1)
+using namespace std;
+const int N=2e5+5;
+const int M=2e5+5;
+int rt[N],a[N],b[N],n,m,nn;
+
+struct PST{
+	int ls,rs,sum;
+};
+vector<PST > tr;
+
+inline void build(int t,int l,int r)
+{
+	if(l==r) return ;
+	int mid=l+r>>1;
+	build(add(tr[t].ls),l,mid);
+	build(add(tr[t].rs),mid+1,r);
+}
+inline void update(int t,int x,int l,int r,int u){
+	tr[t].sum=tr[u].sum+1;//这一步需要在return前执行 
+	if(l==r) return ;
+	
+	int mid=l+r>>1;
+	if(x<=mid) tr[t].rs=tr[u].rs,update(add(tr[t].ls),x,l,mid,tr[u].ls);
+	else tr[t].ls=tr[u].ls,update(add(tr[t].rs),x,mid+1,r,tr[u].rs); 
+}
+inline int query(int u,int v,int l,int r,int k){
+	if(l==r) return l;
+	
+	int x=tr[tr[v].ls].sum-tr[tr[u].ls].sum,mid=l+r>>1;
+	//dbg(l);dbg(r);dbg(x);
+	if(k<=x) return query(tr[u].ls,tr[v].ls,l,mid,k);
+	else return query(tr[u].rs,tr[v].rs,mid+1,r,k-x);
+}
+
+inline void coco()
+{
+	rep(i,1,n) b[i]=a[i];
+	sort(b+1,b+n+1);
+	nn=unique(b+1,b+n+1)-b-1;//注意是从b+1开始 
+	rep(i,1,n) a[i]=lower_bound(b+1,b+nn+1,a[i])-b;
+}
+int main()
+{
+	int x,l,r,k;
+	cin>>n>>m;
+	rep(i,1,n) cin>>a[i];
+	coco();
+	build(add(rt[0]),1,nn);
+	rep(i,1,n) update(add(rt[i]),a[i],1,nn,rt[i-1]);
+	
+	rep(i,1,m){
+		cin>>l>>r>>k;
+		cout<<b[query(rt[l-1],rt[r],1,nn,k)]<<endl;
+	}
+	return 0;
+}

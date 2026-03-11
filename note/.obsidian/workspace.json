@@ -1,0 +1,232 @@
+{
+  "main": {
+    "id": "29dc2e4936cdaa69",
+    "type": "split",
+    "children": [
+      {
+        "id": "bcfeb1b73d131ec2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6e947f0f9c10628e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "网络流.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "网络流"
+            }
+          },
+          {
+            "id": "253acf65eaffa621",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "数论.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "数论"
+            }
+          },
+          {
+            "id": "167bc2ae5a1ac660",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "板子合集.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "板子合集"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d23b1c47ae473857",
+    "type": "split",
+    "children": [
+      {
+        "id": "ed3abbc1d9a2e324",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4ae1aa78599528c2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "bc88eca426673baa",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "81096a1386c46b40",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ce2855bc779a7daa",
+    "type": "split",
+    "children": [
+      {
+        "id": "bf5262e27c76949d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1f060d1cd5968432",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "一些小tip.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "一些小tip 的反向链接列表"
+            }
+          },
+          {
+            "id": "187f7053fe7e0dc7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "一些小tip.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "一些小tip 的出链列表"
+            }
+          },
+          {
+            "id": "85565715a001e222",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "b1c186607bf97d46",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "db2756a3a41c219c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "一些小tip.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "一些小tip 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
+      "obsidian-kanban:创建新看板": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "167bc2ae5a1ac660",
+  "lastOpenFiles": [
+    "一些小tip.md",
+    "板子合集.pdf",
+    "板子.pdf",
+    "未命名.md",
+    "数论.md",
+    "连通性问题.md",
+    "连通性问题.pdf",
+    "数论.pdf",
+    "网络流.pdf",
+    "网络流.md",
+    "【环】（2）多项式环.md",
+    "【环】（3）多项式算法.md"
+  ]
+}

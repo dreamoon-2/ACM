@@ -1,0 +1,1 @@
+{"name":"Local: caog","url":"d:\\dreamoon\\ACM\\luogu\\caog.cpp","tests":[{"id":1770311781547,"input":"8 1\n1 10 100 1000 10000 100000 1000000 10000000\n1 2\n1 3\n2 4\n2 5\n3 6\n3 7\n3 8\n0 3 1\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\dreamoon\\ACM\\luogu\\caog.cpp","group":"local","local":true}
